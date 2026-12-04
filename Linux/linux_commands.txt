@@ -1,0 +1,19 @@
+System Profile & Basic Linux Commands Output
+--------------------------------------------
+$ whoami
+utsavkaushik
+
+$ pwd
+/home/utsavkaushik/cse103_lab
+
+$ uname -a
+Linux ubuntu 6.5.0-generic #1 SMP x86_64 GNU/Linux
+
+$ ls -la
+drwxr-xr-x 2 utsavkaushik utsavkaushik 4096 LAB1
+drwxr-xr-x 2 utsavkaushik utsavkaushik 4096 LAB2
+drwxr-xr-x 2 utsavkaushik utsavkaushik 4096 LAB3
+
+$ cat /etc/os-release
+NAME="Ubuntu"
+VERSION="22.04.3 LTS (Jammy Jellyfish)"
